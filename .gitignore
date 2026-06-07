@@ -20,5 +20,3 @@ coverage
 *.bak
 /.claude
 .codex
-.vercel
-.env*
